@@ -1,0 +1,41 @@
+{
+  "word_top1": 0.5640599001663894,
+  "word_top5": 0.8901830282861897,
+  "expr_top1": 0.0,
+  "per_class": {
+    "negation": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "question": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "neutral": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "total": 0,
+  "errors": 0
+}

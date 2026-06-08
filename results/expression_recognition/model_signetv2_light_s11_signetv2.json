@@ -1,0 +1,71 @@
+{
+  "word_top1": 0.39267886855241263,
+  "word_top5": 0.7803660565723793,
+  "expr_top1": 0.23960066555740434,
+  "per_class": {
+    "neutral": {
+      "correct": 104,
+      "total": 141,
+      "accuracy": 0.7375886524822695
+    },
+    "happy": {
+      "correct": 0,
+      "total": 119,
+      "accuracy": 0.0
+    },
+    "sad": {
+      "correct": 12,
+      "total": 120,
+      "accuracy": 0.1
+    },
+    "negation": {
+      "correct": 1,
+      "total": 102,
+      "accuracy": 0.00980392156862745
+    },
+    "question": {
+      "correct": 27,
+      "total": 119,
+      "accuracy": 0.226890756302521
+    }
+  },
+  "confusion_matrix": [
+    [
+      104,
+      0,
+      7,
+      3,
+      27
+    ],
+    [
+      87,
+      0,
+      7,
+      1,
+      24
+    ],
+    [
+      87,
+      0,
+      12,
+      2,
+      19
+    ],
+    [
+      79,
+      0,
+      5,
+      1,
+      17
+    ],
+    [
+      76,
+      0,
+      11,
+      5,
+      27
+    ]
+  ],
+  "total": 601,
+  "errors": 0
+}

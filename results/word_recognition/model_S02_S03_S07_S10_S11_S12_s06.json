@@ -1,0 +1,8 @@
+{
+  "total": 634,
+  "correct_top1": 10,
+  "correct_top5": 40,
+  "top1_accuracy": 0.015772870662460567,
+  "top5_accuracy": 0.06309148264984227,
+  "samples": 634
+}

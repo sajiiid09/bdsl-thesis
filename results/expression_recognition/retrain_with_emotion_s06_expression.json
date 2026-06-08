@@ -1,0 +1,76 @@
+﻿{
+    "checkpoint":  "retrain_with_emotion",
+    "label":  "S06",
+    "total":  634,
+    "errors":  0,
+    "unseen_labels":  0,
+    "expression":  {
+                       "total":  634,
+                       "correct_top1":  127,
+                       "top1_accuracy":  0.20031545741324921,
+                       "per_class":  {
+                                         "neutral":  {
+                                                         "correct":  0,
+                                                         "total":  125,
+                                                         "accuracy":  0.0
+                                                     },
+                                         "happy":  {
+                                                       "correct":  0,
+                                                       "total":  128,
+                                                       "accuracy":  0.0
+                                                   },
+                                         "sad":  {
+                                                     "correct":  127,
+                                                     "total":  127,
+                                                     "accuracy":  1.0
+                                                 },
+                                         "negation":  {
+                                                          "correct":  0,
+                                                          "total":  126,
+                                                          "accuracy":  0.0
+                                                      },
+                                         "question":  {
+                                                          "correct":  0,
+                                                          "total":  128,
+                                                          "accuracy":  0.0
+                                                      }
+                                     },
+                       "confusion_matrix":  [
+                                                [
+                                                    0,
+                                                    0,
+                                                    125,
+                                                    0,
+                                                    0
+                                                ],
+                                                [
+                                                    0,
+                                                    0,
+                                                    128,
+                                                    0,
+                                                    0
+                                                ],
+                                                [
+                                                    0,
+                                                    0,
+                                                    127,
+                                                    0,
+                                                    0
+                                                ],
+                                                [
+                                                    0,
+                                                    0,
+                                                    126,
+                                                    0,
+                                                    0
+                                                ],
+                                                [
+                                                    0,
+                                                    0,
+                                                    128,
+                                                    0,
+                                                    0
+                                                ]
+                                            ]
+                   }
+}

@@ -1,0 +1,392 @@
+{
+  "total": 601,
+  "errors": 0,
+  "unseen_labels": 39,
+  "word": {
+    "correct_top1": 138,
+    "correct_top5": 364,
+    "top1_accuracy": 0.22961730449251247,
+    "top5_accuracy": 0.6056572379367721
+  },
+  "word_per_class": {
+    "অবাক": {
+      "correct": 1,
+      "total": 10,
+      "accuracy": 0.1
+    },
+    "অর্থ": {
+      "correct": 6,
+      "total": 11,
+      "accuracy": 0.5454545454545454
+    },
+    "অসুস্থ": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "আমরা": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "আমি": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "ইতিহাস": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "উত্তর": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "উদাহরণ": {
+      "correct": 4,
+      "total": 11,
+      "accuracy": 0.36363636363636365
+    },
+    "কবে": {
+      "correct": 1,
+      "total": 11,
+      "accuracy": 0.09090909090909091
+    },
+    "কম্পিউটার": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "কাজ": {
+      "correct": 4,
+      "total": 11,
+      "accuracy": 0.36363636363636365
+    },
+    "কাল": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "কালকে": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "কি": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "কী": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "কেন": {
+      "correct": 1,
+      "total": 11,
+      "accuracy": 0.09090909090909091
+    },
+    "কেমন": {
+      "correct": 2,
+      "total": 11,
+      "accuracy": 0.18181818181818182
+    },
+    "কোথায়": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "খাওয়া": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "খারাপ": {
+      "correct": 1,
+      "total": 10,
+      "accuracy": 0.1
+    },
+    "খুশি": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "গণিত": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "গরম": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "চিন্তা": {
+      "correct": 2,
+      "total": 11,
+      "accuracy": 0.18181818181818182
+    },
+    "ঠান্ডা": {
+      "correct": 3,
+      "total": 8,
+      "accuracy": 0.375
+    },
+    "তুমি": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "থামা": {
+      "correct": 2,
+      "total": 10,
+      "accuracy": 0.2
+    },
+    "দুঃখ": {
+      "correct": 9,
+      "total": 10,
+      "accuracy": 0.9
+    },
+    "দেখা": {
+      "correct": 2,
+      "total": 11,
+      "accuracy": 0.18181818181818182
+    },
+    "ধন্যবাদ": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "নাম": {
+      "correct": 7,
+      "total": 13,
+      "accuracy": 0.5384615384615384
+    },
+    "পছন্দ": {
+      "correct": 5,
+      "total": 10,
+      "accuracy": 0.5
+    },
+    "পড়া": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "পরিবেশ": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "পৃথিবী": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "প্রশ্ন": {
+      "correct": 9,
+      "total": 10,
+      "accuracy": 0.9
+    },
+    "বই": {
+      "correct": 5,
+      "total": 10,
+      "accuracy": 0.5
+    },
+    "বন্ধু": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "বলা": {
+      "correct": 10,
+      "total": 11,
+      "accuracy": 0.9090909090909091
+    },
+    "বাংলাদেশ": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "বিজ্ঞান": {
+      "correct": 2,
+      "total": 8,
+      "accuracy": 0.25
+    },
+    "বিদায়": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "বিশ্ববিদ্যালয়": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "ব্যাখ্যা": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "ভালো": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "ভাষা": {
+      "correct": 6,
+      "total": 10,
+      "accuracy": 0.6
+    },
+    "ভুল": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "ভূগোল": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "মহাবিশ্ব": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "মোবাইল": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "রাগ": {
+      "correct": 8,
+      "total": 10,
+      "accuracy": 0.8
+    },
+    "লেখা": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "শরীর": {
+      "correct": 8,
+      "total": 10,
+      "accuracy": 0.8
+    },
+    "শিক্ষক": {
+      "correct": 8,
+      "total": 9,
+      "accuracy": 0.8888888888888888
+    },
+    "শোনা": {
+      "correct": 3,
+      "total": 11,
+      "accuracy": 0.2727272727272727
+    },
+    "সকাল": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "সঠিক": {
+      "correct": 7,
+      "total": 11,
+      "accuracy": 0.6363636363636364
+    },
+    "সময়": {
+      "correct": 0,
+      "total": 0,
+      "accuracy": 0.0
+    },
+    "সাহায্য": {
+      "correct": 4,
+      "total": 11,
+      "accuracy": 0.36363636363636365
+    },
+    "সুন্দর": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "হ্যাঁ": {
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0
+    },
+    "হ্যালো": {
+      "correct": 8,
+      "total": 10,
+      "accuracy": 0.8
+    }
+  },
+  "expression": {
+    "total": 562,
+    "correct_top1": 139,
+    "top1_accuracy": 0.24733096085409254,
+    "per_class": {
+      "neutral": {
+        "correct": 107,
+        "total": 132,
+        "accuracy": 0.8106060606060606
+      },
+      "happy": {
+        "correct": 2,
+        "total": 111,
+        "accuracy": 0.018018018018018018
+      },
+      "sad": {
+        "correct": 1,
+        "total": 112,
+        "accuracy": 0.008928571428571428
+      },
+      "negation": {
+        "correct": 4,
+        "total": 96,
+        "accuracy": 0.041666666666666664
+      },
+      "question": {
+        "correct": 25,
+        "total": 111,
+        "accuracy": 0.22522522522522523
+      }
+    },
+    "confusion_matrix": [
+      [
+        107,
+        5,
+        1,
+        6,
+        13
+      ],
+      [
+        88,
+        2,
+        3,
+        4,
+        14
+      ],
+      [
+        88,
+        2,
+        1,
+        4,
+        17
+      ],
+      [
+        87,
+        2,
+        0,
+        4,
+        3
+      ],
+      [
+        82,
+        0,
+        1,
+        3,
+        25
+      ]
+    ]
+  }
+}
